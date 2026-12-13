@@ -1,0 +1,3 @@
+The staging area holds selected changes before they are committed.
+.gitignore prevents unwanted files such as logs and secrets from being tracked.
+Teams use branches to develop features independently and merge changes safely.
